@@ -385,7 +385,7 @@
         const F = [["id", "Em ID", "text", 90], ["title", "Title", "sel", 64, ["Smt", "Sri", "Kum", "Late"]], ["name", "Name", "text", 170],
         ["cadre", "Cadre", "sel", 72, ["SGT", "SA", "GHM", "LFL", "Rtd.", "F/P"]], ["subject", "Subject (SA)", "sel", 120, SUBJ], ["place", "Place of working", "text", 170],
         ["mandal", "Mandal", "text", 110], ["cell", "Cell", "text", 100], ["claimed", "Claimed for", "sel", 90, REL], ["patient", "Patient name (if not self)", "text", 150],
-        ["snum", "Sanction no.", "text", 100], ["soff", "Sanction office", "text", 200], ["file", "File no.", "text", 100], ["hosp", "Hospital name", "text", 170],
+        ["snum", "Sanction no.", "text", 100], ["sdate", "Sanction Date", "date", 135], ["soff", "Sanction office", "text", 200], ["file", "File no.", "text", 100], ["fdate", "File Date", "date", 135], ["hosp", "Hospital name", "text", 170],
         ["haddr", "Hospital address", "text", 120], ["from", "Treatment from", "date", 135], ["to", "Treatment to", "date", 135], ["disease", "Disease", "text", 130],
         ["amt", "Amount (₹)", "number", 95], ["fwd", "Proposal forwarded by", "text", 160], ["sdate", "Medical sanction date", "date", 135], ["procno", "DEO proc. no.", "text", 105]];
         const blank = () => Object.fromEntries(F.map(f => [f[0], ""]));
@@ -431,11 +431,12 @@
   <p class="ref" style="padding-left:10pt;margin:0">1. G.O Ms No 74 M.H &amp; F.W ( R ) Department Dated: 15-03-2005.</p>
   <p class="ref" style="padding-left:10pt;margin:0">2. G.O Ms No 40 Edn Dated: 07-05-2005.</p>
   <p class="ref" style="padding-left:10pt;margin:0">3. G.O Ms No. 68 of MH &amp; FW (K1) Dept Dt: 28-03-2011.</p>
-  <p class="ref" style="padding-left:10pt;margin:0">4. This office Lr.No. ${esc(e.file) Dtd:}.</p>
+  <p class="ref" style="padding-left:10pt;margin:0">4. This office Lr.No. ${esc(e.file)} Dtd:${fd(e.fdate)} </p>
   <p class="ref" style="padding-left:10pt;margin:0">5. Lr.No. ${esc(e.snum)} Dated ${fd(e.sdate)} From ${esc(e.soff)}</p></div></div>
  <div class="stars">********</div>
  <p>&emsp;&emsp;In view of the proposals submitted <b> ${esc(e.fwd)}, Mdl. ${esc(e.mandal)} </b> and basing on the scrutiny report of ${esc(e.soff)} vide reference 4th cited, and above under the powers delegated to the Head of the Department in the G.O 2nd read above, sanction hereby agreed for an amount of Rs. <b>${esc(amt)}/- (${esc(w)} Only)</b> towards medical expenses incurred by <b>${esc(e.name)}, ${esc(desig(e))}, ${esc(loc)}</b> as is <b>${esc(rel)}</b> has undergone medical treatment<b>${e.disease ? " (" + esc(e.disease) + ")" : ""} at ${esc(e.hosp)}, ${esc(e.haddr)}.</b> Period from <b> ${fd(e.from)} to ${fd(e.to)}.</b></p>
- <p>&emsp;&emsp;The <b>${esc(e.fwd)}, Mdl ${esc(e.mandal)}, Dist. ${esc(dist)}</b> is requested to draw an amount of <b>Rs. ${esc(amt)}/- (${esc(w)} Only)</b> and disburse to the incumbent as per G.O 2nd read above. The expenditure shall be debited to the Head of Account to which the salaries of incumbent is being drawn working at present further the head of the Institution concerned are directed to entry this effect in the Original Service Register of the Individual under proper attestation.</p>
+ <p>&emsp;&emsp;The <b>${esc(e.fwd)}, Mdl ${esc(e.mandal)}, Dist. ${esc(dist)}</b> is requested to draw an amount of <b>Rs. ${esc(amt)}/- (${esc(w)} Only)</b> and disburse to the incumbent as per G.O 2nd read above.</p>
+ <p>&emsp;&emsp;The expenditure shall be debited to the Head of Account to which the salaries of incumbent is being drawn working at present further the head of the Institution concerned are directed to entry this effect in the Original Service Register of the Individual under proper attestation.</p>
  <p>&emsp;&emsp;The genuineness of the bills and the identity of the claimant is the responsibility of the drawing and disbursing officer concerned. And any erroneous claiming found in this bill the same will be recovered from the incumbent in lump sum and action will be initiated as per the CCA rules in vogue.</p>
  <p style="margin:12pt 0 0">The Original Bills are herewith enclosed.<br>The receipts of the proceedings should be acknowledged.</p>
  <div class="sig"><b>District Educational Officer${S.o.fac ? " (FAC)" : ""}<br>${esc(dist)}.</b></div>
@@ -477,7 +478,7 @@
             const body = S.rows.map((r, i) => `<tr data-r="${i}"><td class="n">${i + 1}</td>${F.map(([k, , t, w, op]) => `<td>${t === "sel" ? `<select data-k="${k}" style="width:${w}px">${op.map(v => `<option ${r[k] === v ? "selected" : ""}>${v}</option>`).join("")}</select>` : `<input data-k="${k}" type="${t}" value="${esc(r[k])}" style="width:${w}px">`}</td>`).join("")}<td><button class="x" data-del="${i}" title="Remove row ${i + 1}" aria-label="Remove row ${i + 1}">×</button></td></tr>`).join("");
             return `<div class="grid"><table class="g">${head}${body}</table></div>`
         }
-        function missing(e) {const m = [];["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate"].forEach(k => {if (!String(e[k]).trim()) m.push(F.find(f => f[0] === k)[1])}); return m}
+        function missing(e) {const m = [];["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate", "fdate"].forEach(k => {if (!String(e[k]).trim()) m.push(F.find(f => f[0] === k)[1])}); return m}
         function drawData() {
             $("main").innerHTML = officeForm() + `<div class="bar"><button class="b" id="add" ${S.rows.length >= MAX ? "disabled" : ""}>Add row</button><span class="hint" id="cnt"></span><span class="sp"></span><button class="b alt" id="go">Generate documents</button></div>` + gridHTML() + `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
             count()
