@@ -385,7 +385,7 @@
         const F = [["id", "Em ID", "text", 90], ["title", "Title", "sel", 64, ["Smt", "Sri", "Kum", "Late"]], ["name", "Name", "text", 170],
         ["cadre", "Cadre", "sel", 72, ["SGT", "SA", "GHM", "LFL", "Rtd.", "F/P"]], ["subject", "Subject (SA)", "sel", 120, SUBJ], ["place", "Place of working", "text", 170],
         ["mandal", "Mandal", "text", 110], ["cell", "Cell", "text", 100], ["claimed", "Claimed for", "sel", 90, REL], ["patient", "Patient name (if not self)", "text", 150],
-        ["snum", "Sanction no.", "text", 100], ["soff", "Sanction office", "text", 200], ["file", "File no.", "text", 100], ["hosp", "Hospital name", "text", 170],
+        ["snum", "Sanction no.", "text", 100], ["soff", "Sanction office", "text", 200], ["file", "File no.", "text", 100], ["fdate", "File Date", "date", 135], ["hosp", "Hospital name", "text", 170],
         ["haddr", "Hospital address", "text", 120], ["from", "Treatment from", "date", 135], ["to", "Treatment to", "date", 135], ["disease", "Disease", "text", 130],
         ["amt", "Amount (₹)", "number", 95], ["fwd", "Proposal forwarded by", "text", 160], ["sdate", "Medical sanction date", "date", 135], ["procno", "DEO proc. no.", "text", 105]];
         const blank = () => Object.fromEntries(F.map(f => [f[0], ""]));
@@ -431,7 +431,7 @@
   <p class="ref" style="padding-left:10pt;margin:0">1. G.O Ms No 74 M.H &amp; F.W ( R ) Department Dated: 15-03-2005.</p>
   <p class="ref" style="padding-left:10pt;margin:0">2. G.O Ms No 40 Edn Dated: 07-05-2005.</p>
   <p class="ref" style="padding-left:10pt;margin:0">3. G.O Ms No. 68 of MH &amp; FW (K1) Dept Dt: 28-03-2011.</p>
-  <p class="ref" style="padding-left:10pt;margin:0">4. This office Lr.No. ${esc(e.file)} Dt:</p>
+  <p class="ref" style="padding-left:10pt;margin:0">4. This office Lr.No. ${esc(e.file) Dtd:${fd(e.fdate)} Dt:</p>
   <p class="ref" style="padding-left:10pt;margin:0">5. Lr.No. ${esc(e.snum)} Dated ${fd(e.sdate)} From ${esc(e.soff)}</p></div></div>
  <div class="stars">********</div>
  <p>&emsp;&emsp;In view of the proposals submitted <b> ${esc(e.fwd)}, Mdl. ${esc(e.mandal)} </b> and basing on the scrutiny report of ${esc(e.soff)} vide reference 4th cited, and above under the powers delegated to the Head of the Department in the G.O 2nd read above, sanction hereby agreed for an amount of Rs. <b>${esc(amt)}/- (${esc(w)} Only)</b> towards medical expenses incurred by <b>${esc(e.name)}, ${esc(desig(e))}, ${esc(loc)}</b> as is <b>${esc(rel)}</b> has undergone medical treatment<b>${e.disease ? " (" + esc(e.disease) + ")" : ""} at ${esc(e.hosp)}, ${esc(e.haddr)}.</b> Period from <b> ${fd(e.from)} to ${fd(e.to)}.</b></p>
