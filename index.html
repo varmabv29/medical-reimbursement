@@ -379,7 +379,7 @@
     <script>
         "use strict";
         const MAX = 30, KEY = "medsanction.v1";
-        const SUBJ = ["", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci", "Bio Science", "Social Studies", "PD", "SGT", "SA"];
+        const SUBJ = ["", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci", "Bio Science", "Social Studies", "PD", "GHM", "SGT", "SA"];
         const REL = ["Self", "Wife", "Husband", "Son", "Daughter", "Father", "Mother"];
         // key, label, type, width, options  (same 22 columns as the Emp Data sheet)
         const F = [["id", "Em ID", "text", 90], ["title", "Title", "sel", 64, ["Smt", "Sri", "Kum", "Late"]], ["name", "Name", "text", 170],
@@ -425,7 +425,7 @@
             return `<section class="page">
  <h2>PROCEEDINGS OF THE DISTRICT EDUCATIONAL OFFICER, ${esc(dist.toUpperCase())}</h2>
  <h2 style="font-weight:400"><b>(Present: ${esc(o.sal)} ${esc(o.deo)})</b></h2>
- <div class="row"><span>Proc. Rc.No. ${esc(no)}</span><span style="margin-right:40pt">Date: ${fd(o.date)}</span></div>
+ <div class="row"><span style="margin-left:30pt">Proc. Rc.No. ${esc(no)}</span><span style="margin-right:50pt">Date: ${fd(o.date)}</span></div>
  <div class="sub" style="padding-left:40pt;margin:0"><b>Sub:-</b><span style="padding-left:10pt;margin:0">Medical Attendance - Medical Reimbursement Proposals of <b> ${esc(who(e))}</b>, <b>${esc(desig(e))}</b>, <b>${esc(e.place)}, Mdl. ${esc(e.mandal)}, Dist. ${esc(dist)}</b> - Matching Orders - Issued.</span></div>
  <div class="sub" style="padding-left:40pt;margin:0"><b>Ref:-</b><div>
   <p class="ref" style="padding-left:10pt;margin:0">1. G.O Ms No 74 M.H &amp; F.W ( R ) Department Dated: 15-03-2005.</p>
