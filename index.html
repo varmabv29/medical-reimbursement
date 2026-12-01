@@ -477,7 +477,7 @@
             const body = S.rows.map((r, i) => `<tr data-r="${i}"><td class="n">${i + 1}</td>${F.map(([k, , t, w, op]) => `<td>${t === "sel" ? `<select data-k="${k}" style="width:${w}px">${op.map(v => `<option ${r[k] === v ? "selected" : ""}>${v}</option>`).join("")}</select>` : `<input data-k="${k}" type="${t}" value="${esc(r[k])}" style="width:${w}px">`}</td>`).join("")}<td><button class="x" data-del="${i}" title="Remove row ${i + 1}" aria-label="Remove row ${i + 1}">×</button></td></tr>`).join("");
             return `<div class="grid"><table class="g">${head}${body}</table></div>`
         }
-        function missing(e) {const m = [];["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate"].forEach(k => {if (!String(e[k]).trim()) m.push(F.find(f => f[0] === k)[1])}); return m}
+        function missing(e) {const m = [];["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate", "fdate"].forEach(k => {if (!String(e[k]).trim()) m.push(F.find(f => f[0] === k)[1])}); return m}
         function drawData() {
             $("main").innerHTML = officeForm() + `<div class="bar"><button class="b" id="add" ${S.rows.length >= MAX ? "disabled" : ""}>Add row</button><span class="hint" id="cnt"></span><span class="sp"></span><button class="b alt" id="go">Generate documents</button></div>` + gridHTML() + `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
             count()
