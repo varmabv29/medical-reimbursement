@@ -13,19 +13,18 @@
             --desk: #e8ecf2;
             --card: #fff;
             --acc: #1f3f8f;
-            --accbg: #e5ebf8;
-            --warn: #a43b1c
+            --warn: #a43b1c;
         }
 
         * {
-            box-sizing: border-box
+            box-sizing: border-box;
         }
 
         body {
             margin: 0;
             background: var(--desk);
             color: var(--ink);
-            font: 14px/1.45 "Segoe UI", system-ui, Arial, sans-serif
+            font: 14px/1.45 "Segoe UI", system-ui, Arial, sans-serif;
         }
 
         header {
@@ -36,25 +35,25 @@
             flex-wrap: wrap;
             gap: 12px;
             align-items: center;
-            justify-content: space-between
+            justify-content: space-between;
         }
 
         h1 {
             font-size: 18px;
-            margin: 0
+            margin: 0;
         }
 
         header p {
             margin: 2px 0 0;
             color: var(--mute);
-            font-size: 13px
+            font-size: 13px;
         }
 
         nav {
             display: flex;
             gap: 4px;
             padding: 10px 20px 0;
-            flex-wrap: wrap
+            flex-wrap: wrap;
         }
 
         nav button {
@@ -65,13 +64,13 @@
             padding: 9px 16px;
             border-radius: 8px 8px 0 0;
             cursor: pointer;
-            font: inherit
+            font: inherit;
         }
 
         nav button.on {
             background: var(--card);
             color: var(--acc);
-            font-weight: 600
+            font-weight: 600;
         }
 
         main {
@@ -79,7 +78,7 @@
             margin: 0 20px 20px;
             border: 1px solid var(--line);
             padding: 18px;
-            min-height: 60vh
+            min-height: 60vh;
         }
 
         button.b,
@@ -91,18 +90,18 @@
             padding: 7px 14px;
             border-radius: 6px;
             cursor: pointer;
-            font: inherit
+            font: inherit;
         }
 
         button.b.alt,
         label.b.alt {
             background: var(--card);
-            color: var(--acc)
+            color: var(--acc);
         }
 
         button.b:disabled {
             opacity: .45;
-            cursor: default
+            cursor: default;
         }
 
         button:focus-visible,
@@ -110,14 +109,14 @@
         select:focus-visible,
         label.b:focus-within {
             outline: 3px solid #7aa2ff;
-            outline-offset: 1px
+            outline-offset: 1px;
         }
 
         .office {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
             gap: 10px;
-            margin-bottom: 16px
+            margin-bottom: 16px;
         }
 
         .office label {
@@ -125,7 +124,7 @@
             flex-direction: column;
             gap: 3px;
             color: var(--mute);
-            font-size: 12px
+            font-size: 12px;
         }
 
         input,
@@ -136,7 +135,7 @@
             border-radius: 4px;
             padding: 5px 7px;
             background: #fff;
-            width: 100%
+            width: 100%;
         }
 
         .bar {
@@ -144,28 +143,28 @@
             gap: 8px;
             flex-wrap: wrap;
             align-items: center;
-            margin: 0 0 12px
+            margin: 0 0 12px;
         }
 
         .bar .sp {
-            flex: 1
+            flex: 1;
         }
 
         .hint {
             color: var(--mute);
-            font-size: 13px
+            font-size: 13px;
         }
 
         .grid {
             overflow: auto;
             border: 1px solid var(--line);
-            max-height: 68vh
+            max-height: 68vh;
         }
 
         table.g {
             border-collapse: separate;
             border-spacing: 0;
-            font-size: 13px
+            font-size: 13px;
         }
 
         table.g th {
@@ -176,29 +175,29 @@
             text-align: left;
             padding: 6px;
             border-bottom: 1px solid var(--line);
-            white-space: nowrap
+            white-space: nowrap;
         }
 
         table.g td {
             padding: 2px;
-            border-bottom: 1px solid #e6eaf1
+            border-bottom: 1px solid #e6eaf1;
         }
 
         table.g td.n {
             padding: 0 8px;
             color: var(--mute);
-            text-align: right
+            text-align: right;
         }
 
         table.g input,
         table.g select {
             border-color: transparent;
-            border-radius: 0
+            border-radius: 0;
         }
 
         table.g tr:hover input,
         table.g tr:hover select {
-            border-color: var(--line)
+            border-color: var(--line);
         }
 
         .x {
@@ -206,12 +205,12 @@
             background: none;
             color: var(--warn);
             cursor: pointer;
-            font-size: 16px
+            font-size: 16px;
         }
 
         .warn {
             color: var(--warn);
-            font-size: 12px
+            font-size: 12px;
         }
 
         .sheets {
@@ -221,7 +220,7 @@
             flex-direction: column;
             align-items: center;
             gap: 18px;
-            overflow: auto
+            overflow: auto;
         }
 
         .page {
@@ -232,113 +231,119 @@
             padding: 14mm 15mm;
             font-family: Calibri, Carlito, Arial, sans-serif;
             box-shadow: 0 2px 10px #0005;
-            font-size: 12pt
+            font-size: 12pt;
         }
 
         .page h2 {
             text-align: center;
             font-size: 14pt;
-            margin: 0 0 3pt
+            margin: 0 0 3pt;
         }
 
         .page p {
             margin: 0 0 9pt;
             text-align: justify;
-            line-height: 1.5
+            line-height: 1.5;
         }
 
         .page .row {
             display: flex;
             justify-content: space-between;
             font-weight: 700;
-            margin: 10pt 0
+            margin: 10pt 0;
         }
 
         .page .ref {
             margin: 0;
-            padding-left: 30pt
+            padding-left: 10pt;
         }
 
         .page .sub {
             display: flex;
             gap: 10pt;
-            margin: 8pt 0 6pt;
+            margin: 0;
+            padding-left: 40pt;
         }
 
         .page .sub b {
-            white-space: nowrap
+            white-space: nowrap;
         }
 
         .page .stars {
             text-align: center;
-            margin: 8pt 0
+            margin: 8pt 0;
         }
 
         .page .sig {
             margin: 34pt 0 22pt 55%;
-            text-align: center
+            text-align: center;
         }
 
         .page.note {
-            font-size: 14pt
+            font-size: 14pt;
+        }
+
+        .page.note p.body-line {
+            line-height: 2.1;
+            margin-bottom: 20px;
         }
 
         .page table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 11pt
+            font-size: 11pt;
         }
 
         .page th,
         .page td {
             border: 1px solid #000;
             padding: 4pt 5pt;
-            vertical-align: top
+            vertical-align: top;
         }
 
         .page th {
             text-align: center;
-            background: #f1f1f1
+            background: #f1f1f1;
         }
 
         .page td.r {
             text-align: right;
-            white-space: nowrap
+            white-space: nowrap;
         }
 
         .empty {
             padding: 40px;
             text-align: center;
-            color: var(--mute)
+            color: var(--mute);
         }
 
         @page {
             size: A4;
-            margin: 0
+            margin: 0;
         }
 
         @media print {
             body {
-                background: #fff
+                background: #fff;
             }
 
             header,
             nav,
             .bar,
             .noprint {
-                display: none !important
+                display: none !important;
             }
 
             main {
                 margin: 0;
                 border: 0;
-                padding: 0
+                padding: 0;
             }
 
             .sheets {
                 padding: 0;
                 background: none;
-                gap: 0
+                gap: 0;
             }
 
             .page {
@@ -348,12 +353,12 @@
                 width: auto;
                 min-height: 0;
                 height: 297mm;
-                overflow: hidden
+                overflow: hidden;
             }
 
             .page:last-child {
                 page-break-after: auto;
-                break-after: auto
+                break-after: auto;
             }
         }
     </style>
@@ -366,8 +371,7 @@
             <p>Enter each claim once. Proceedings, Note File and Consolidation are written from the same data.</p>
         </div>
         <div class="bar" style="margin:0">
-            <label class="b alt" tabindex="0">Import Excel<input id="imp" type="file" accept=".xlsx,.xls"
-                    hidden></label>
+            <label class="b alt" tabindex="0">Import Excel<input id="imp" type="file" accept=".xlsx,.xls" hidden></label>
             <button class="b alt" id="sample">Load sample</button>
             <button class="b alt" id="clear">Clear all</button>
         </div>
@@ -378,46 +382,118 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <script>
         "use strict";
-        const MAX = 30, KEY = "medsanction.v1";
-        const SUBJ = ["", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci", "Bio Science", "Social Studies", "PD", "GHM", "SGT", "SA"];
+
+        const MAX = 30;
+        const KEY = "medsanction.v1";
+
+        const SUBJ = [
+            "", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci",
+            "Bio Science", "Social Studies", "PD", "GHM", "SGT",
+            "Rtd SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA"
+        ];
+        const CADRES = [
+            "SGT", "SA", "GHM", "LFL", "Rtd.", "F/P",
+            "Rtd. SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA", "Rtd. PD"
+        ];
         const REL = ["Self", "Wife", "Husband", "Son", "Daughter", "Father", "Mother"];
-        // key, label, type, width, options  (same 22 columns as the Emp Data sheet)
-        const F = [["id", "Em ID", "text", 90], ["title", "Title", "sel", 64, ["Smt", "Sri", "Kum", "Late"]], ["name", "Name", "text", 170],
-        ["cadre", "Cadre", "sel", 72, ["SGT", "SA", "GHM", "LFL", "Rtd.", "F/P", "Rtd. SGT", "Rtd. LFL HM", "Rtd. GHM", "Rtd. SA", "Rtd. PD"]], ["subject", "Subject (SA)", "sel", 120, SUBJ], ["place", "Place of working", "text", 170],
-        ["mandal", "Mandal", "text", 110], ["cell", "Cell", "text", 100], ["claimed", "Claimed for", "sel", 90, REL], ["patient", "Patient name (if not self)", "text", 150],
-        ["snum", "Sanction no.", "text", 100], ["sdate", "Sanction Date", "date", 135], ["soff", "Sanction office", "text", 200], ["file", "File no.", "text", 100], ["fdate", "File Date", "date", 135], ["hosp", "Hospital name", "text", 170],
-        ["haddr", "Hospital address", "text", 120], ["from", "Treatment from", "date", 135], ["to", "Treatment to", "date", 135], ["disease", "Disease", "text", 130],
-        ["amt", "Amount (₹)", "number", 95], ["fwd", "Proposal forwarded by", "text", 160], ["sdate", "Medical sanction date", "date", 135], ["procno", "DEO proc. no.", "text", 105]];
+
+        // Active fields used in Proceedings, Note File, and Consolidation: [key, label, type, width, options]
+        const F = [
+            ["title",   "Title",                        "sel",    64,  ["Smt", "Sri", "Kum", "Late"]],
+            ["name",    "Name",                         "text",   170],
+            ["cadre",   "Cadre",                        "sel",    85,  CADRES],
+            ["subject", "Subject (SA)",                 "sel",    120, SUBJ],
+            ["place",   "Place of working",             "text",   170],
+            ["mandal",  "Mandal",                       "text",   110],
+            ["claimed", "Claimed for",                  "sel",    90,  REL],
+            ["patient", "Patient name (if not self)",   "text",   150],
+            ["snum",    "Sanction no.",                 "text",   100],
+            ["sdate",   "Medical sanction date",        "date",   135],
+            ["soff",    "Sanction office",              "text",   200],
+            ["file",    "File no.",                     "text",   100],
+            ["fdate",   "File Date",                    "date",   135],
+            ["hosp",    "Hospital name",                "text",   170],
+            ["haddr",   "Hospital address",             "text",   120],
+            ["from",    "Treatment from",               "date",   135],
+            ["to",      "Treatment to",                 "date",   135],
+            ["disease", "Disease",                      "text",   130],
+            ["amt",     "Amount (₹)",                   "number", 95],
+            ["fwd",     "Proposal forwarded by",        "text",   160],
+            ["procno",  "DEO proc. no.",                "text",   105]
+        ];
+
         const blank = () => Object.fromEntries(F.map(f => [f[0], ""]));
+
         const SAMPLE = {
-            o: {district: "Nizamabad", sal: "Sri", deo: "D. Saya Goud, M.A.", rc: "1105/A2/2025", date: "2026-11-20", lr: "A5/2026", fac: true},
-            rows: [{id: "2030179", title: "Smt", name: "P. GANGADHAR", cadre: "SGT", subject: "", place: "MPUPS SATAPUR", mandal: "Renjal", cell: "", claimed: "Wife", patient: "P. Swapna", snum: "7225/MR", soff: "The Chairman, District Medical Board", file: "1215/A2/26", hosp: "Navatha Dental Hospital", haddr: "Nizamabad", from: "2026-03-16", to: "2026-03-24", disease: "Dental Treatment", amt: "10000", fwd: "MEO, RENJAL", sdate: "2026-09-30", procno: "a/2026"},
-            {id: "20323", title: "Smt", name: "GANGAMANI", cadre: "SA", subject: "Telugu", place: "ZPHS POLICELINE", mandal: "NIZAMABAD", cell: "", claimed: "Husband", patient: "RAMULU", snum: "1555/2023", soff: "HYDERABAD", file: "125/23", hosp: "KIMS", haddr: "HYDERABAD", from: "2025-12-12", to: "2025-12-13", disease: "SURGERY", amt: "25000", fwd: "ZPHS POLICELINE", sdate: "2026-12-31", procno: "a/2026"}]
+            o: {
+                district: "Nizamabad",
+                sal: "Sri",
+                deo: "D. Saya Goud, M.A.",
+                rc: "1105/A2/2025",
+                date: "2026-11-20",
+                fac: true
+            },
+            rows: [
+                {
+                    title: "Smt", name: "P. GANGADHAR", cadre: "SGT", subject: "",
+                    place: "MPUPS SATAPUR", mandal: "Renjal", claimed: "Wife", patient: "P. Swapna",
+                    snum: "7225/MR", sdate: "2026-09-30", soff: "The Chairman, District Medical Board",
+                    file: "1215/A2/26", fdate: "2026-10-05", hosp: "Navatha Dental Hospital", haddr: "Nizamabad",
+                    from: "2026-03-16", to: "2026-03-24", disease: "Dental Treatment",
+                    amt: "10000", fwd: "MEO, RENJAL", procno: "a/2026"
+                },
+                {
+                    title: "Smt", name: "GANGAMANI", cadre: "SA", subject: "Telugu",
+                    place: "ZPHS POLICELINE", mandal: "NIZAMABAD", claimed: "Husband", patient: "RAMULU",
+                    snum: "1555/2023", sdate: "2026-12-31", soff: "HYDERABAD",
+                    file: "125/23", fdate: "2026-11-10", hosp: "KIMS", haddr: "HYDERABAD",
+                    from: "2025-12-12", to: "2025-12-13", disease: "SURGERY",
+                    amt: "25000", fwd: "ZPHS POLICELINE", procno: "a/2026"
+                }
+            ]
         };
+
         let S, tab = "data", pick = "all";
-        try {S = JSON.parse(localStorage.getItem(KEY))} catch (e) { }
+        try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { }
         if (!S || !S.o || !Array.isArray(S.rows)) S = JSON.parse(JSON.stringify(SAMPLE));
-        const save = () => {try {localStorage.setItem(KEY, JSON.stringify(S))} catch (e) { } };
+        const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
 
         /* ---------- helpers ---------- */
-        const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-        const fd = iso => {const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso || ""); return m ? `${m[3]}-${m[2]}-${m[1]}` : (iso || "……")};
+        const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+        const fd = iso => {
+            const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso || "");
+            return m ? `${m[3]}-${m[2]}-${m[1]}` : (iso || "……");
+        };
+        const fdProc = iso => {
+            const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso || "");
+            return m ? `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-${m[2]}-${m[1]}` : "……";
+        };
+
         const ones = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen"];
         const tens = ["", "", "Twenty", "Thirty", "Forty", "Fifty", "Sixty", "Seventy", "Eighty", "Ninety"];
         const w2 = n => n < 20 ? ones[n] : tens[Math.floor(n / 10)] + (n % 10 ? " " + ones[n % 10] : "");
         const w3 = n => (n > 99 ? ones[Math.floor(n / 100)] + " Hundred" + (n % 100 ? " " : "") : "") + (n % 100 ? w2(n % 100) : "");
         function words(n) {
-            n = Math.floor(Number(n)) || 0; if (!n) return "Zero";
-            const parts = [[1e7, "Crore"], [1e5, "Lakh"], [1e3, "Thousand"]]; let o = [];
-            for (const [d, l] of parts) {if (n >= d) {o.push(w2(Math.floor(n / d)) + " " + l); n %= d} }
-            if (n) o.push(w3(n)); return o.join(" ")
+            n = Math.floor(Number(n)) || 0;
+            if (!n) return "Zero";
+            const parts = [[1e7, "Crore"], [1e5, "Lakh"], [1e3, "Thousand"]];
+            const out = [];
+            for (const [d, l] of parts) {
+                if (n >= d) {
+                    out.push(w2(Math.floor(n / d)) + " " + l);
+                    n %= d;
+                }
+            }
+            if (n) out.push(w3(n));
+            return out.join(" ");
         }
-        const valid = () => S.rows.map((r, i) => ({...r, _i: i})).filter(r => r.name.trim());
+
+        const valid = () => S.rows.map((r, i) => ({ ...r, _i: i })).filter(r => (r.name || "").trim());
         const who = e => `${e.title} ${e.name}`;
         const desig = e => [e.cadre, e.cadre === "SA" ? e.subject : ""].filter(Boolean).join(", ");
-        const D = () => S.o.district.trim() || "……";
+        const D = () => (S.o.district || "").trim() || "……";
 
-        /* ---------- document templates (text follows the workbook formulas) ---------- */
+        /* ---------- document templates ---------- */
         function proceeding(e) {
             const o = S.o, dist = D(), no = e.procno || o.rc, amt = e.amt, w = words(amt);
             const rel = e.claimed === "Self" || !e.claimed ? "Self" : `${e.claimed}, ${e.patient}`;
@@ -425,121 +501,246 @@
             return `<section class="page">
  <h2>PROCEEDINGS OF THE DISTRICT EDUCATIONAL OFFICER, ${esc(dist.toUpperCase())}</h2>
  <h2 style="font-weight:400"><b>(Present: ${esc(o.sal)} ${esc(o.deo)})</b></h2>
- <div class="row"><span style="margin-left:30pt">Proc. Rc.No. ${esc(no)}</span><span style="margin-right:50pt">Date: ${fd(o.date)}</span></div>
- <div class="sub" style="padding-left:40pt;margin:0"><b>Sub:-</b><span style="padding-left:10pt;margin:0">Medical Attendance - Medical Reimbursement Proposals of <b> ${esc(who(e))}</b>, <b>${esc(desig(e))}</b>, <b>${esc(e.place)}, Mdl. ${esc(e.mandal)}, Dist. ${esc(dist)}</b> - Matching Orders - Issued.</span></div>
+ <div class="row"><span style="margin-left:30pt">Proc. Rc.No. ${esc(no)}</span><span style="margin-right:80px">Date: ${fdProc(o.date)}</span></div>
+ <div class="sub"><b>Sub:-</b><span style="padding-left:10pt">Medical Attendance - Medical Reimbursement Proposals of <b>${esc(who(e))}</b>, <b>${esc(desig(e))}</b>, <b>${esc(e.place)}, Mdl. ${esc(e.mandal)}, Dist. ${esc(dist)}</b> - Matching Orders - Issued.</span></div>
  <br>
- <div class="sub" style="padding-left:40pt;margin:0"><b>Ref:-</b><div>
-  <p class="ref" style="padding-left:10pt;margin:0">1. G.O Ms No 74 M.H &amp; F.W ( R ) Department Dated: 15-03-2005.</p>
-  <p class="ref" style="padding-left:10pt;margin:0">2. G.O Ms No 40 Edn Dated: 07-05-2005.</p>
-  <p class="ref" style="padding-left:10pt;margin:0">3. G.O Ms No. 68 of MH &amp; FW (K1) Dept Dt: 28-03-2011.</p>
-  <p class="ref" style="padding-left:10pt;margin:0">4. This office Lr.No. ${esc(e.file)} Dtd:${fd(e.fdate)} </p>
-  <p class="ref" style="padding-left:10pt;margin:0">5. Lr.No. ${esc(e.snum)} Dated ${fd(e.sdate)} From ${esc(e.soff)}</p></div></div>
+ <div class="sub"><b>Ref:-</b><div>
+  <p class="ref">1. G.O Ms No 74 M.H &amp; F.W ( R ) Department Dated: 15-03-2005.</p>
+  <p class="ref">2. G.O Ms No 40 Edn Dated: 07-05-2005.</p>
+  <p class="ref">3. G.O Ms No. 68 of MH &amp; FW (K1) Dept Dt: 28-03-2011.</p>
+  <p class="ref">4. This office Lr.No. ${esc(e.file)} Dtd: ${fd(e.fdate)}</p>
+  <p class="ref">5. Lr.No. ${esc(e.snum)} Dated ${fd(e.sdate)} From ${esc(e.soff)}</p></div></div>
  <div class="stars">********</div>
- <p>&emsp;&emsp;In view of the proposals submitted <b> ${esc(e.fwd)}, Mdl. ${esc(e.mandal)} </b> and basing on the scrutiny report of ${esc(e.soff)} vide reference 4th cited, and above under the powers delegated to the Head of the Department in the G.O 2nd read above, sanction hereby agreed for an amount of Rs. <b>${esc(amt)}/- (${esc(w)} Only)</b> towards medical expenses incurred by <b>${esc(e.name)}, ${esc(desig(e))}, ${esc(loc)}</b> as is <b>${esc(rel)}</b> has undergone medical treatment<b>${e.disease ? " (" + esc(e.disease) + ")" : ""} at ${esc(e.hosp)}, ${esc(e.haddr)}.</b> Period from <b> ${fd(e.from)} to ${fd(e.to)}.</b></p>
+ <p>&emsp;&emsp;In view of the proposals submitted <b>${esc(e.fwd)}, Mdl. ${esc(e.mandal)}</b> and basing on the scrutiny report of ${esc(e.soff)} vide reference 4th cited, and above under the powers delegated to the Head of the Department in the G.O 2nd read above, sanction hereby agreed for an amount of Rs. <b>${esc(amt)}/- (${esc(w)} Only)</b> towards medical expenses incurred by <b>${esc(e.name)}, ${esc(desig(e))}, ${esc(loc)}</b> as is <b>${esc(rel)}</b> has undergone medical treatment<b>${e.disease ? " (" + esc(e.disease) + ")" : ""} at ${esc(e.hosp)}, ${esc(e.haddr)}.</b> Period from <b>${fd(e.from)} to ${fd(e.to)}.</b></p>
  <p>&emsp;&emsp;The <b>${esc(e.fwd)}, Mdl ${esc(e.mandal)}, Dist. ${esc(dist)}</b> is requested to draw an amount of <b>Rs. ${esc(amt)}/- (${esc(w)} Only)</b> and disburse to the incumbent as per G.O 2nd read above. The expenditure shall be debited to the Head of Account to which the salaries of incumbent is being drawn working at present further the head of the Institution concerned are directed to entry this effect in the Original Service Register of the Individual under proper attestation.</p>
  <p>&emsp;&emsp;The genuineness of the bills and the identity of the claimant is the responsibility of the drawing and disbursing officer concerned. And any erroneous claiming found in this bill the same will be recovered from the incumbent in lump sum and action will be initiated as per the CCA rules in vogue.</p>
  <p style="margin:12pt 0 0">The Original Bills are herewith enclosed.<br>The receipts of the proceedings should be acknowledged.</p>
  <div class="sig"><b>District Educational Officer${S.o.fac ? " (FAC)" : ""}<br>${esc(dist)}.</b></div>
- <p style="margin:0">To<br>The Individual concerned.<br>The Headmaster/Mandal Educational Officer concerned<br>Dist. ${esc(dist)}.</p></section>`
+ <p style="margin:0">To<br>The Individual concerned.<br>The Headmaster/Mandal Educational Officer concerned<br>Dist. ${esc(dist)}.</p>
+</section>`;
         }
 
         function note(e) {
             const w = words(e.amt);
             return `<section class="page note">
- <div style="text-align:right;margin-bottom:16pt"><b>No: ${esc(e.procno)}</b></div> 
+ <div style="text-align:right;margin-bottom:16pt"><b>No: ${esc(e.procno)}</b></div>
  <p style="text-align:left;margin-bottom:12pt">Submitted Sir,</p>
- <p style ="line-height:2.1; "margin-bottom:20px;"> &emsp;&emsp;1.&emsp;It is submitted that ${esc(e.soff)} has scrutinized the Medical Bills vide Rc.No: <b>${esc(e.snum)}</b> Dated <b>${fd(e.sdate)}</b> for <b>${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> in respect of <b>${esc(e.name)} ${esc(desig(e))}, ${esc(e.place)} Mdl ${esc(e.mandal)}</b> along with Scrutiny and Screening Certificates.</p>
- <p style ="line-height:2.1; "margin-bottom:20px;">&emsp;&emsp;2.&emsp;In this connection it is submitted that for orders whether sanction may be accorded for an amount of <b> Rs.${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> towards the reimbursement of the medical expenses incurred by the above individual. The <b> ${esc(e.fwd)}</b> may be directed to draw and disburse the amount to the incumbent.</p>
- <p style ="line-height:2.1; "margin-bottom:20px;">&emsp;&emsp;3.&emsp;Draft proceeding is also placed herewith for kind approval please.</p>
- </section>`}
+ <p class="body-line">&emsp;&emsp;1.&emsp;It is submitted that ${esc(e.soff)} has scrutinized the Medical Bills vide Rc.No: <b>${esc(e.snum)}</b> Dated <b>${fd(e.sdate)}</b> for <b>${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> in respect of <b>${esc(e.name)} ${esc(desig(e))}, ${esc(e.place)} Mdl ${esc(e.mandal)}</b> along with Scrutiny and Screening Certificates.</p>
+ <p class="body-line">&emsp;&emsp;2.&emsp;In this connection it is submitted that for orders whether sanction may be accorded for an amount of <b>Rs.${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> towards the reimbursement of the medical expenses incurred by the above individual. The <b>${esc(e.fwd)}</b> may be directed to draw and disburse the amount to the incumbent.</p>
+ <p class="body-line">&emsp;&emsp;3.&emsp;Draft proceeding is also placed herewith for kind approval please.</p>
+</section>`;
+        }
 
         function consolidation(list) {
-            let total = 0;
-            const rows = list.map((e, i) => {total += Number(e.amt) || 0; return `<tr><td>${i + 1}</td><td>${esc(e.file)}</td><td>${esc(who(e))}, ${esc(desig(e))}</td><td>${esc(e.place)}</td><td>${esc(e.mandal)}</td><td>${esc(e.snum)}<br>${fd(e.sdate)}</td><td class="r">${esc(e.amt)}</td></tr>`}).join("");
+            const rows = list.map((e, i) => `<tr>
+ <td>${i + 1}</td>
+ <td>${esc(e.file)}</td>
+ <td>${esc(who(e))}, ${esc(desig(e))}</td>
+ <td>${esc(e.place)}</td>
+ <td>${esc(e.mandal)}</td>
+ <td>${esc(e.snum)}<br>${fd(e.sdate)}</td>
+ <td class="r">${esc(e.amt)}</td>
+</tr>`).join("");
+
             return `<section class="page">
  <h2 style="font-size:15pt">MEDICAL REIMBURSEMENT SANCTION PROPOSALS</h2>
- <h2 style="margin:6pt 0 14pt">THE DISTRICT EDUCATIONAL OFFICER ${esc(D().toUpperCase())} TELANGANA HYDERABAD.<br>Dt: ${fd(S.o.date)}</h2>
- <table><tr><th>S.No.</th><th>File No.</th><th>Name of the individual &amp; Designation</th><th>Place of Working</th><th>Mandal</th><th>Sanction Proc.No &amp; Date of Medical Board</th><th>Amount</th></tr>${rows}
- <tr><td colspan="6" style="text-align:right;font-weight:700">Total</td><td class="r"><b>${total}</b></td></tr></table>
- <div class="sig" style="margin-left:60%">District Educational Officer<br>${esc(D())}</div></section>`
+ <h2 style="margin:6pt 0 14pt">THE DISTRICT EDUCATIONAL OFFICER ${esc(D().toUpperCase())} TELANGANA HYDERABAD.<br>Dt: ${fdProc(S.o.date)}</h2>
+ <table>
+  <tr><th>S.No.</th><th>File No.</th><th>Name of the individual &amp; Designation</th><th>Place of Working</th><th>Mandal</th><th>Sanction Proc.No &amp; Date of Medical Board</th><th>Amount</th></tr>
+  ${rows}
+ </table>
+ <div class="sig" style="margin-left:60%">District Educational Officer<br>${esc(D())}</div>
+</section>`;
         }
 
         /* ---------- UI ---------- */
         const $ = id => document.getElementById(id);
-        const TABS = [["data", "1. Enter data"], ["proc", "2. Proceedings"], ["note", "3. Note File"], ["cons", "4. Consolidation"]];
-        function drawTabs() {$("tabs").innerHTML = TABS.map(([k, l]) => `<button data-t="${k}" class="${k === tab ? "on" : ""}">${l}</button>`).join("")}
-        function officeForm() {
-            const o = S.o, f = (k, l, t = "text", x = "") => `<label>${l}<input data-o="${k}" type="${t}" value="${esc(o[k])}" ${x}></label>`;
-            return `<div class="office">${f("district", "DEO district")}<label>Title<select data-o="sal">${["Sri", "Smt"].map(v => `<option ${o.sal === v ? "selected" : ""}>${v}</option>`).join("")}</select></label>${f("deo", "DEO name")}${f("rc", "Proc. Rc.No. (used if a row has none)")}${f("date", "Proc. date", "date")}${f("lr", "Office Lr. No. (Note File)")}
- <label>Signature line<select data-o="fac"><option value="1" ${o.fac ? "selected" : ""}>District Educational Officer (FAC)</option><option value="" ${o.fac ? "" : "selected"}>District Educational Officer</option></select></label></div>`
+        const TABS = [
+            ["data", "1. Enter data"],
+            ["proc", "2. Proceedings"],
+            ["note", "3. Note File"],
+            ["cons", "4. Consolidation"]
+        ];
+
+        function drawTabs() {
+            $("tabs").innerHTML = TABS.map(([k, l]) => `<button data-t="${k}" class="${k === tab ? "on" : ""}">${l}</button>`).join("");
         }
+
+        function officeForm() {
+            const o = S.o;
+            const field = (k, l, t = "text") => `<label>${l}<input data-o="${k}" type="${t}" value="${esc(o[k])}"></label>`;
+            return `<div class="office">
+ ${field("district", "DEO district")}
+ <label>Title<select data-o="sal">${["Sri", "Smt"].map(v => `<option ${o.sal === v ? "selected" : ""}>${v}</option>`).join("")}</select></label>
+ ${field("deo", "DEO name")}
+ ${field("rc", "Proc. Rc.No. (used if a row has none)")}
+ ${field("date", "Proc. date", "date")}
+ <label>Signature line<select data-o="fac"><option value="1" ${o.fac ? "selected" : ""}>District Educational Officer (FAC)</option><option value="" ${o.fac ? "" : "selected"}>District Educational Officer</option></select></label>
+</div>`;
+        }
+
         function gridHTML() {
             const head = `<tr><th>#</th>${F.map(f => `<th>${f[1]}</th>`).join("")}<th></th></tr>`;
-            const body = S.rows.map((r, i) => `<tr data-r="${i}"><td class="n">${i + 1}</td>${F.map(([k, , t, w, op]) => `<td>${t === "sel" ? `<select data-k="${k}" style="width:${w}px">${op.map(v => `<option ${r[k] === v ? "selected" : ""}>${v}</option>`).join("")}</select>` : `<input data-k="${k}" type="${t}" value="${esc(r[k])}" style="width:${w}px">`}</td>`).join("")}<td><button class="x" data-del="${i}" title="Remove row ${i + 1}" aria-label="Remove row ${i + 1}">×</button></td></tr>`).join("");
-            return `<div class="grid"><table class="g">${head}${body}</table></div>`
+            const body = S.rows.map((r, i) => `<tr data-r="${i}">
+ <td class="n">${i + 1}</td>
+ ${F.map(([k, , t, w, op]) => `<td>${t === "sel"
+                ? `<select data-k="${k}" style="width:${w}px">${op.map(v => `<option ${r[k] === v ? "selected" : ""}>${v}</option>`).join("")}</select>`
+                : `<input data-k="${k}" type="${t}" value="${esc(r[k])}" style="width:${w}px">`}</td>`).join("")}
+ <td><button class="x" data-del="${i}" title="Remove row ${i + 1}" aria-label="Remove row ${i + 1}">×</button></td>
+</tr>`).join("");
+            return `<div class="grid"><table class="g">${head}${body}</table></div>`;
         }
-        function missing(e) {const m = [];["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate", "fdate"].forEach(k => {if (!String(e[k]).trim()) m.push(F.find(f => f[0] === k)[1])}); return m}
+
+        function missing(e) {
+            const req = ["name", "place", "mandal", "snum", "soff", "fwd", "amt", "sdate", "fdate"];
+            return req.filter(k => !String(e[k] || "").trim()).map(k => F.find(f => f[0] === k)[1]);
+        }
+
         function drawData() {
-            $("main").innerHTML = officeForm() + `<div class="bar"><button class="b" id="add" ${S.rows.length >= MAX ? "disabled" : ""}>Add row</button><span class="hint" id="cnt"></span><span class="sp"></span><button class="b alt" id="go">Generate documents</button></div>` + gridHTML() + `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
-            count()
+            $("main").innerHTML = officeForm() +
+                `<div class="bar"><button class="b" id="add" ${S.rows.length >= MAX ? "disabled" : ""}>Add row</button><span class="hint" id="cnt"></span><span class="sp"></span><button class="b alt" id="go">Generate documents</button></div>` +
+                gridHTML() +
+                `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
+            count();
         }
-        function count() {const v = valid(), t = v.reduce((a, e) => a + (Number(e.amt) || 0), 0); const el = $("cnt"); if (el) el.textContent = `${v.length} claim${v.length === 1 ? "" : "s"} · total ₹ ${t.toLocaleString("en-IN")}`}
+
+        function count() {
+            const v = valid();
+            const t = v.reduce((a, e) => a + (Number(e.amt) || 0), 0);
+            const el = $("cnt");
+            if (el) el.textContent = `${v.length} claim${v.length === 1 ? "" : "s"} · total ₹ ${t.toLocaleString("en-IN")}`;
+        }
+
         function drawDoc() {
             const v = valid();
-            if (!v.length) {$("main").innerHTML = `<div class="empty">No claims yet. Enter at least one employee name on the data tab.</div>`; return }
+            if (!v.length) {
+                $("main").innerHTML = `<div class="empty">No claims yet. Enter at least one employee name on the data tab.</div>`;
+                return;
+            }
             if (pick !== "all" && !v.some(e => String(e._i) === pick)) pick = "all";
             const sel = tab === "cons" ? "" : `<label>Employee <select id="pick"><option value="all">All employees (${v.length})</option>${v.map(e => `<option value="${e._i}" ${String(e._i) === pick ? "selected" : ""}>${esc(who(e))}</option>`).join("")}</select></label>`;
             const list = pick === "all" || tab === "cons" ? v : v.filter(e => String(e._i) === pick);
-            const warn = list.map(e => ({e, m: missing(e)})).filter(x => x.m.length).map(x => `${esc(x.e.name)}: ${x.m.join(", ")}`);
+            const warn = list.map(e => ({ e, m: missing(e) })).filter(x => x.m.length).map(x => `${esc(x.e.name)}: ${x.m.join(", ")}`);
             const html = tab === "cons" ? consolidation(v) : list.map(tab === "proc" ? proceeding : note).join("");
-            $("main").innerHTML = `<div class="bar">${sel}<span class="sp"></span><button class="b" id="print">Print / Save as PDF</button><button class="b alt" id="word">Download for Word</button></div>${warn.length ? `<p class="warn">Blank fields: ${warn.join(" · ")}</p>` : ""}<div class="sheets" id="sheets">${html}</div>`
+            $("main").innerHTML = `<div class="bar">${sel}<span class="sp"></span><button class="b" id="print">Print / Save as PDF</button><button class="b alt" id="word">Download for Word</button></div>${warn.length ? `<p class="warn">Blank fields: ${warn.join(" · ")}</p>` : ""}<div class="sheets" id="sheets">${html}</div>`;
         }
-        function draw() {drawTabs(); tab === "data" ? drawData() : drawDoc()}
+
+        function draw() {
+            drawTabs();
+            tab === "data" ? drawData() : drawDoc();
+        }
 
         document.addEventListener("click", e => {
-            const b = e.target.closest("button"); if (!b) return;
-            if (b.dataset.t) {tab = b.dataset.t; draw()}
-            else if (b.id === "add") {S.rows.push(blank()); save(); drawData()}
-            else if (b.dataset.del !== undefined) {S.rows.splice(+b.dataset.del, 1); if (!S.rows.length) S.rows.push(blank()); save(); drawData()}
-            else if (b.id === "go") {tab = "proc"; draw()}
+            const b = e.target.closest("button");
+            if (!b) return;
+            if (b.dataset.t) { tab = b.dataset.t; draw(); }
+            else if (b.id === "add") { S.rows.push(blank()); save(); drawData(); }
+            else if (b.dataset.del !== undefined) {
+                S.rows.splice(+b.dataset.del, 1);
+                if (!S.rows.length) S.rows.push(blank());
+                save();
+                drawData();
+            }
+            else if (b.id === "go") { tab = "proc"; draw(); }
             else if (b.id === "print") window.print();
             else if (b.id === "word") toWord();
-            else if (b.id === "sample") {if (confirm("Replace all data with the two sample claims?")) {S = JSON.parse(JSON.stringify(SAMPLE)); save(); draw()} }
-            else if (b.id === "clear") {if (confirm("Remove every claim? This cannot be undone.")) {S.rows = [blank()]; save(); draw()} }
+            else if (b.id === "sample") {
+                if (confirm("Replace all data with the two sample claims?")) {
+                    S = JSON.parse(JSON.stringify(SAMPLE));
+                    save();
+                    draw();
+                }
+            }
+            else if (b.id === "clear") {
+                if (confirm("Remove every claim? This cannot be undone.")) {
+                    S.rows = [blank()];
+                    save();
+                    draw();
+                }
+            }
         });
+
         document.addEventListener("input", e => {
             const t = e.target;
-            if (t.dataset.o) {S.o[t.dataset.o] = t.dataset.o === "fac" ? !!t.value : t.value; save()}
-            else if (t.dataset.k) {S.rows[+t.closest("tr").dataset.r][t.dataset.k] = t.value; save(); count()}
-            else if (t.id === "pick") {pick = t.value; drawDoc()}
+            if (t.dataset.o) {
+                S.o[t.dataset.o] = t.dataset.o === "fac" ? !!t.value : t.value;
+                save();
+            } else if (t.dataset.k) {
+                S.rows[+t.closest("tr").dataset.r][t.dataset.k] = t.value;
+                save();
+                count();
+            } else if (t.id === "pick") {
+                pick = t.value;
+                drawDoc();
+            }
         });
+
         function toWord() {
             const css = ".page{font-family:Calibri,Arial;font-size:12pt;page-break-after:always}.page h2{text-align:center;font-size:14pt}.page p{text-align:justify}.row{font-weight:bold}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:4pt}.sig{margin-left:55%;text-align:center}";
             const doc = `<html xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>${css}</style></head><body>${$("sheets").innerHTML}</body></html>`;
-            const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + doc], {type: "application/msword"}));
-            a.download = ({proc: "Proceedings", note: "Note_File", cons: "Consolidation"})[tab] + ".doc"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000)
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(new Blob(["\ufeff" + doc], { type: "application/msword" }));
+            a.download = ({ proc: "Proceedings", note: "Note_File", cons: "Consolidation" })[tab] + ".doc";
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(a.href), 2000);
         }
 
-        /* ---------- import from the original workbook (Emp Data tab) ---------- */
+        /* ---------- import from Excel (Emp Data tab) ---------- */
+        const EXCEL_COLS = {
+            title: 2, name: 3, cadre: 5, subject: 6, place: 7, mandal: 8,
+            claimed: 10, patient: 11, snum: 12, soff: 13, file: 14,
+            hosp: 15, haddr: 16, from: 17, to: 18, disease: 19,
+            amt: 20, fwd: 21, sdate: 22, procno: 23
+        };
+
         $("imp").addEventListener("change", async ev => {
-            const f = ev.target.files[0]; if (!f) return;
-            if (typeof XLSX === "undefined") {alert("The Excel reader could not load (it needs an internet connection). Enter the data in the grid instead."); return }
+            const f = ev.target.files[0];
+            if (!f) return;
+            if (typeof XLSX === "undefined") {
+                alert("The Excel reader could not load (it needs an internet connection). Enter the data in the grid instead.");
+                return;
+            }
             try {
-                const wb = XLSX.read(await f.arrayBuffer(), {type: "array"});
+                const wb = XLSX.read(await f.arrayBuffer(), { type: "array" });
                 const ws = wb.Sheets["Emp Data"] || wb.Sheets[wb.SheetNames[0]];
-                const a = XLSX.utils.sheet_to_json(ws, {header: 1, raw: true, defval: ""});
+                const a = XLSX.utils.sheet_to_json(ws, { header: 1, raw: true, defval: "" });
                 const iso = v => typeof v === "number" ? new Date(Math.round((v - 25569) * 864e5)).toISOString().slice(0, 10) : String(v || "");
                 const g = (r, c) => (a[r] && a[r][c] !== undefined) ? a[r][c] : "";
-                const cols = [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]; // B,C,D,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X
-                const dates = ["from", "to", "sdate"];
+                const dates = ["from", "to", "sdate", "fdate"];
                 const rows = [];
-                for (let r = 10; r < 40; r++) {const o = blank(); F.forEach((fl, i) => {const v = g(r, cols[i]); o[fl[0]] = dates.includes(fl[0]) ? iso(v) : String(v)}); if (o.name.trim()) rows.push(o)}
-                if (!rows.length) {alert("No employee rows found on the Emp Data sheet (rows 11–40)."); return }
-                S.o = {district: String(g(3, 3)).trim() || S.o.district, sal: String(g(4, 3)) || S.o.sal, deo: String(g(4, 4)) || S.o.deo, rc: String(g(5, 3)), date: iso(g(6, 3)) || S.o.date, lr: String(g(3, 8)), fac: S.o.fac};
-                S.rows = rows; save(); tab = "data"; draw();
-            } catch (err) {alert("Could not read that file: " + err.message)}
+
+                for (let r = 10; r < 40; r++) {
+                    const o = blank();
+                    for (const [k, col] of Object.entries(EXCEL_COLS)) {
+                        const v = g(r, col);
+                        o[k] = dates.includes(k) ? iso(v) : String(v);
+                    }
+                    if (o.name.trim()) rows.push(o);
+                }
+
+                if (!rows.length) {
+                    alert("No employee rows found on the Emp Data sheet (rows 11–40).");
+                    return;
+                }
+
+                S.o = {
+                    district: String(g(3, 3)).trim() || S.o.district,
+                    sal: String(g(4, 3)) || S.o.sal,
+                    deo: String(g(4, 4)) || S.o.deo,
+                    rc: String(g(5, 3)),
+                    date: iso(g(6, 3)) || S.o.date,
+                    fac: S.o.fac
+                };
+                S.rows = rows;
+                save();
+                tab = "data";
+                draw();
+            } catch (err) {
+                alert("Could not read that file: " + err.message);
+            }
             ev.target.value = "";
         });
+
         draw();
     </script>
 </body>
