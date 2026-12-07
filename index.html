@@ -371,7 +371,8 @@
             <p>Enter each claim once. Proceedings, Note File and Consolidation are written from the same data.</p>
         </div>
         <div class="bar" style="margin:0">
-            <label class="b alt" tabindex="0">Import Excel<input id="imp" type="file" accept=".xlsx,.xls" hidden></label>
+            <label class="b alt" tabindex="0">Import Excel<input id="imp" type="file" accept=".xlsx,.xls"
+                    hidden></label>
             <button class="b alt" id="sample">Load sample</button>
             <button class="b alt" id="clear">Clear all</button>
         </div>
@@ -386,40 +387,40 @@
         const MAX = 30;
         const KEY = "medsanction.v1";
 
-        const SUBJ = [
-            "", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci",
-            "Bio Science", "Social Studies", "PD", "GHM", "SGT",
-            "Rtd SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA"
-        ];
+        //const SUBJ = [
+        //   "", "Telugu", "Hindi", "English", "Mathematics", "Phy Sci",
+        //   "Bio Science", "Social Studies", "PD", "GHM", "SGT",
+        //   "Rtd SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA"
+        // ];
         const CADRES = [
-            "SGT", "SA", "GHM", "LFL", "Rtd.", "F/P", "F/P Rtd.", "F/P W/o Late","F/P H/o Late",
-            "Rtd. SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA", "Rtd. PD", "PET", "Rtd. PET"
+            "SGT", "SA", "GHM", "LFL", "Rtd.", "F/P",
+            "Rtd. SGT", "Rtd.LFL HM", "Rtd. GHM", "Rtd. SA", "Rtd. PD"
         ];
         const REL = ["Self", "Wife", "Husband", "Son", "Daughter", "Father", "Mother"];
 
         // Active fields used in Proceedings, Note File, and Consolidation: [key, label, type, width, options]
         const F = [
-            ["title",   "Title",                        "sel",    64,  ["Smt/Sri.", "Kum", "Late"]],
-            ["name",    "Name",                         "text",   170],
-            ["cadre",   "Cadre",                        "sel",    85,  CADRES],
-            ["subject", "Subject (SA)",                 "sel",    120, SUBJ],
-            ["place",   "Place of working",             "text",   170],
-            ["mandal",  "Mandal",                       "text",   110],
-            ["claimed", "Claimed for",                  "sel",    90,  REL],
-            ["patient", "Patient name (if not self)",   "text",   150],
-            ["snum",    "Sanction no.",                 "text",   100],
-            ["sdate",   "Medical sanction date",        "date",   135],
-            ["soff",    "Sanction office",              "text",   200],
-            ["file",    "File no.",                     "text",   100],
-            ["fdate",   "File Date",                    "date",   135],
-            ["hosp",    "Hospital name",                "text",   170],
-            ["haddr",   "Hospital address",             "text",   120],
-            ["from",    "Treatment from",               "date",   135],
-            ["to",      "Treatment to",                 "date",   135],
-            ["disease", "Disease",                      "text",   130],
-            ["amt",     "Amount (₹)",                   "number", 95],
-            ["fwd",     "Proposal forwarded by",        "text",   160],
-            ["procno",  "DEO proc. no.",                "text",   105]
+            ["title", "Title", "sel", 64, ["Smt/Sri.", "Kum.", "Late"]],
+            ["name", "Name", "text", 170],
+            ["cadre", "Cadre", "sel", 85, CADRES],
+            //  ["subject", "Subject (SA)", "sel", 120, SUBJ],
+            ["place", "Place of working", "text", 170],
+            ["mandal", "Mandal", "text", 110],
+            ["claimed", "Claimed for", "sel", 90, REL],
+            ["patient", "Patient name (if not self)", "text", 150],
+            ["snum", "Sanction no.", "text", 100],
+            ["sdate", "Medical sanction date", "date", 135],
+            ["soff", "Sanction office", "text", 200],
+            ["file", "File no.", "text", 100],
+            ["fdate", "File Date", "date", 135],
+            ["hosp", "Hospital name", "text", 170],
+            ["haddr", "Hospital address", "text", 120],
+            ["from", "Treatment from", "date", 135],
+            ["to", "Treatment to", "date", 135],
+            ["disease", "Disease", "text", 130],
+            ["amt", "Amount (₹)", "number", 95],
+            ["fwd", "Proposal forwarded by", "text", 160],
+            ["procno", "DEO proc. no.", "text", 105]
         ];
 
         const blank = () => Object.fromEntries(F.map(f => [f[0], ""]));
@@ -435,7 +436,7 @@
             },
             rows: [
                 {
-                    title: "Smt", name: "P. GANGADHAR", cadre: "SGT", subject: "",
+                    title: "Smt", name: "P. GANGADHAR", cadre: "SGT", //subject: "",
                     place: "MPUPS SATAPUR", mandal: "Renjal", claimed: "Wife", patient: "P. Swapna",
                     snum: "7225/MR", sdate: "2026-09-30", soff: "The Chairman, District Medical Board",
                     file: "1215/A2/26", fdate: "2026-10-05", hosp: "Navatha Dental Hospital", haddr: "Nizamabad",
@@ -443,7 +444,7 @@
                     amt: "10000", fwd: "MEO, RENJAL", procno: "a/2026"
                 },
                 {
-                    title: "Smt", name: "GANGAMANI", cadre: "SA", subject: "Telugu",
+                    title: "Smt", name: "GANGAMANI", cadre: "SA", //subject: "Telugu",
                     place: "ZPHS POLICELINE", mandal: "NIZAMABAD", claimed: "Husband", patient: "RAMULU",
                     snum: "1555/2023", sdate: "2026-12-31", soff: "HYDERABAD",
                     file: "125/23", fdate: "2026-11-10", hosp: "KIMS", haddr: "HYDERABAD",
@@ -454,12 +455,12 @@
         };
 
         let S, tab = "data", pick = "all";
-        try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { }
+        try {S = JSON.parse(localStorage.getItem(KEY));} catch (e) { }
         if (!S || !S.o || !Array.isArray(S.rows)) S = JSON.parse(JSON.stringify(SAMPLE));
-        const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
+        const save = () => {try {localStorage.setItem(KEY, JSON.stringify(S));} catch (e) { } };
 
         /* ---------- helpers ---------- */
-        const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+        const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
         const fd = iso => {
             const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso || "");
             return m ? `${m[3]}-${m[2]}-${m[1]}` : (iso || "……");
@@ -488,9 +489,10 @@
             return out.join(" ");
         }
 
-        const valid = () => S.rows.map((r, i) => ({ ...r, _i: i })).filter(r => (r.name || "").trim());
+        const valid = () => S.rows.map((r, i) => ({...r, _i: i})).filter(r => (r.name || "").trim());
         const who = e => `${e.title} ${e.name}`;
-        const desig = e => [e.cadre, e.cadre === "SA" ? e.subject : ""].filter(Boolean).join(", ");
+        //const desig = e => [e.cadre, e.cadre === "SA" ? e.subject : ""].filter(Boolean).join(", ");
+        const desig = e => e.cadre || "";
         const D = () => (S.o.district || "").trim() || "……";
 
         /* ---------- document templates ---------- */
@@ -525,7 +527,7 @@
             return `<section class="page note">
  <div style="text-align:right;margin-bottom:16pt"><b>No: ${esc(e.procno)}</b></div>
  <p style="text-align:left;margin-bottom:12pt">Submitted Sir,</p>
- <p class="body-line">&emsp;&emsp;1.&emsp;It is submitted that ${esc(e.soff)} has scrutinized the Medical Bills vide Rc.No: <b>${esc(e.snum)}</b> Dated <b>${fd(e.sdate)}</b> for <b>${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> in respect of <b>${esc(e.name)} ${esc(desig(e))}, ${esc(e.place)} Mdl ${esc(e.mandal)}</b> along with Scrutiny and Screening Certificates.</p>
+ <p class="body-line">&emsp;&emsp;1.&emsp;It is submitted that ${esc(e.soff)} has scrutinized the Medical Bills vide Rc.No: <b>${esc(e.snum)}</b> Dated <b>${fd(e.sdate)}</b> for <b>${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> in respect of  <b> ${esc(who(e))} ${esc(desig(e))}, ${esc(e.place)}, Mdl: ${esc(e.mandal)}</b> along with Scrutiny and Screening Certificates.</p>
  <p class="body-line">&emsp;&emsp;2.&emsp;In this connection it is submitted that for orders whether sanction may be accorded for an amount of <b>Rs.${esc(e.amt)}/- (${esc(w)} Rupees Only)</b> towards the reimbursement of the medical expenses incurred by the above individual. The <b>${esc(e.fwd)}</b> may be directed to draw and disburse the amount to the incumbent.</p>
  <p class="body-line">&emsp;&emsp;3.&emsp;Draft proceeding is also placed herewith for kind approval please.</p>
 </section>`;
@@ -600,7 +602,8 @@
             $("main").innerHTML = officeForm() +
                 `<div class="bar"><button class="b" id="add" ${S.rows.length >= MAX ? "disabled" : ""}>Add row</button><span class="hint" id="cnt"></span><span class="sp"></span><button class="b alt" id="go">Generate documents</button></div>` +
                 gridHTML() +
-                `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
+                //`<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Subject is used only for SA. Everything is saved in this browser.</p>`;
+                `<p class="hint">Amount in words is written automatically (Indian system: lakh, crore). Everything is saved in this browser.</p>`
             count();
         }
 
@@ -620,7 +623,7 @@
             if (pick !== "all" && !v.some(e => String(e._i) === pick)) pick = "all";
             const sel = tab === "cons" ? "" : `<label>Employee <select id="pick"><option value="all">All employees (${v.length})</option>${v.map(e => `<option value="${e._i}" ${String(e._i) === pick ? "selected" : ""}>${esc(who(e))}</option>`).join("")}</select></label>`;
             const list = pick === "all" || tab === "cons" ? v : v.filter(e => String(e._i) === pick);
-            const warn = list.map(e => ({ e, m: missing(e) })).filter(x => x.m.length).map(x => `${esc(x.e.name)}: ${x.m.join(", ")}`);
+            const warn = list.map(e => ({e, m: missing(e)})).filter(x => x.m.length).map(x => `${esc(x.e.name)}: ${x.m.join(", ")}`);
             const html = tab === "cons" ? consolidation(v) : list.map(tab === "proc" ? proceeding : note).join("");
             $("main").innerHTML = `<div class="bar">${sel}<span class="sp"></span><button class="b" id="print">Print / Save as PDF</button><button class="b alt" id="word">Download for Word</button></div>${warn.length ? `<p class="warn">Blank fields: ${warn.join(" · ")}</p>` : ""}<div class="sheets" id="sheets">${html}</div>`;
         }
@@ -633,15 +636,15 @@
         document.addEventListener("click", e => {
             const b = e.target.closest("button");
             if (!b) return;
-            if (b.dataset.t) { tab = b.dataset.t; draw(); }
-            else if (b.id === "add") { S.rows.push(blank()); save(); drawData(); }
+            if (b.dataset.t) {tab = b.dataset.t; draw();}
+            else if (b.id === "add") {S.rows.push(blank()); save(); drawData();}
             else if (b.dataset.del !== undefined) {
                 S.rows.splice(+b.dataset.del, 1);
                 if (!S.rows.length) S.rows.push(blank());
                 save();
                 drawData();
             }
-            else if (b.id === "go") { tab = "proc"; draw(); }
+            else if (b.id === "go") {tab = "proc"; draw();}
             else if (b.id === "print") window.print();
             else if (b.id === "word") toWord();
             else if (b.id === "sample") {
@@ -679,15 +682,15 @@
             const css = ".page{font-family:Calibri,Arial;font-size:12pt;page-break-after:always}.page h2{text-align:center;font-size:14pt}.page p{text-align:justify}.row{font-weight:bold}table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:4pt}.sig{margin-left:55%;text-align:center}";
             const doc = `<html xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>${css}</style></head><body>${$("sheets").innerHTML}</body></html>`;
             const a = document.createElement("a");
-            a.href = URL.createObjectURL(new Blob(["\ufeff" + doc], { type: "application/msword" }));
-            a.download = ({ proc: "Proceedings", note: "Note_File", cons: "Consolidation" })[tab] + ".doc";
+            a.href = URL.createObjectURL(new Blob(["\ufeff" + doc], {type: "application/msword"}));
+            a.download = ({proc: "Proceedings", note: "Note_File", cons: "Consolidation"})[tab] + ".doc";
             a.click();
             setTimeout(() => URL.revokeObjectURL(a.href), 2000);
         }
 
         /* ---------- import from Excel (Emp Data tab) ---------- */
         const EXCEL_COLS = {
-            title: 2, name: 3, cadre: 5, subject: 6, place: 7, mandal: 8,
+            title: 2, name: 3, cadre: 5, place: 7, mandal: 8,
             claimed: 10, patient: 11, snum: 12, soff: 13, file: 14,
             hosp: 15, haddr: 16, from: 17, to: 18, disease: 19,
             amt: 20, fwd: 21, sdate: 22, procno: 23
@@ -701,9 +704,9 @@
                 return;
             }
             try {
-                const wb = XLSX.read(await f.arrayBuffer(), { type: "array" });
+                const wb = XLSX.read(await f.arrayBuffer(), {type: "array"});
                 const ws = wb.Sheets["Emp Data"] || wb.Sheets[wb.SheetNames[0]];
-                const a = XLSX.utils.sheet_to_json(ws, { header: 1, raw: true, defval: "" });
+                const a = XLSX.utils.sheet_to_json(ws, {header: 1, raw: true, defval: ""});
                 const iso = v => typeof v === "number" ? new Date(Math.round((v - 25569) * 864e5)).toISOString().slice(0, 10) : String(v || "");
                 const g = (r, c) => (a[r] && a[r][c] !== undefined) ? a[r][c] : "";
                 const dates = ["from", "to", "sdate", "fdate"];
