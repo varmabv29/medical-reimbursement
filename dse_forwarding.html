@@ -538,15 +538,14 @@
  <td>${esc(who(e))}, ${esc(desig(e))}</td>
  <td>${esc(e.place)}</td>
  <td>${esc(e.mandal)}</td>
- <td>${esc(e.snum)}<br>${fd(e.sdate)}</td>
  <td class="r">${esc(e.amt)}</td>
 </tr>`).join("");
 
             return `<section class="page">
- <h2 style="font-size:15pt">MEDICAL REIMBURSEMENT SANCTION PROPOSALS</h2>
- <h2 style="margin:6pt 0 14pt">THE DISTRICT EDUCATIONAL OFFICER ${esc(D().toUpperCase())} TELANGANA HYDERABAD.<br>Dt: ${fdProc(S.o.date)}</h2>
+ <h2 style="font-size:11pt">LIST OF FORWARDED TO THE DIRECTOR SCHOOL EDUCATION TELANGANA HYDERABAD</h2>
+ <h2 style="margin:6pt 0 14pt; font-size:10pt";>MEDICAL REIMBURSEMENT SUBMISSION OF PROPOSALS. &nbsp;&nbsp; Dt: ${fdProc(S.o.date)} <br><u> ANNEXURE</u> </h2> 
  <table>
-  <tr><th>S.No.</th><th>File No.</th><th>Name of the individual &amp; Designation</th><th>Place of Working</th><th>Mandal</th><th>Sanction Proc.No &amp; Date of Medical Board</th><th>Amount</th></tr>
+  <tr><th>S.No.</th><th>File No.</th><th>Name of the individual &amp; Designation</th><th>Place of Working</th><th>Mandal</th><th>Amount</th></tr>
   ${rows}
  </table>
  <div class="sig" style="margin-left:60%">District Educational Officer<br>${esc(D())}</div>
