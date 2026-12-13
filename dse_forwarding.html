@@ -503,16 +503,16 @@
             const rel = e.claimed === "Self" || !e.claimed ? "Self" : `${e.claimed}${e.patient ? `, ${e.patient}` : ""}`;
             const loc = [e.place, e.mandal ? `Mdl. ${e.mandal}` : "", `Dist. ${dist}`].filter(Boolean).join(", ");
             const checklist = [
-                ["Application of the individual in Appendix-II", "05"],
-                ["Emergency Certificate issued by the concerned hospital / referral letter from the treating hospital", "10"],
-                ["Essential Certificate from the Authorized Medical Attendance", "08"],
-                ["Discharge Summary / Record Sheet of the patient", "25"],
-                ["Copy of the Government Order recognizing the hospital", "09"],
+                ["Application of the individual in Appendix-II", " "],
+                ["Emergency Certificate issued by the concerned hospital / referral letter from the treating hospital", " "],
+                ["Essential Certificate from the Authorized Medical Attendance", " "],
+                ["Discharge Summary / Record Sheet of the patient", " "],
+                ["Copy of the Government Order recognizing the hospital", " "],
                 ["Medical bills in original and duplicate", "Enclosed"],
                 ["Abstract of bills duly attested by the Head of the Office", "Yes"],
-                ["Legal Heir Certificate, wherever applicable", rel === "Self" ? "N/A" : "Enclosed"],
-                ["Declaration in the prescribed proforma", "06"],
-                ["Genuineness Certificate / EHS non-claim certificate", "11"]
+                ["Legal Heir Certificate, wherever applicable", rel === "Self" ? "N/A" : " "],
+                ["Declaration in the prescribed proforma", " "],
+                ["Genuineness Certificate / EHS non-claim certificate", " "]
             ];
             return `<section class="page note">
                 <div class="note-top"><span>Submitted:-</span><span>NOTE No. ${esc(e.procno || S.o.rc || "……")}</span></div>
