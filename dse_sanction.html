@@ -494,7 +494,7 @@
 
         const valid = () => S.rows.map((r, i) => ({...r, _i: i})).filter(r => (r.name || "").trim());
         const who = e => `${e.title} ${e.name}`;
-        const whos = e => `${e.name}';
+        const whos = e => `${e.name}`;
         //const desig = e => [e.cadre, e.cadre === "SA" ? e.subject : ""].filter(Boolean).join(", ");
         const desig = e => e.cadre || "";
         const D = () => (S.o.district || "").trim() || "……";
